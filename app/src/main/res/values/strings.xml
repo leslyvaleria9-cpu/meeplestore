@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">MeepleStore</string>
+    <string name="back_action">⬅️ Volver</string>
+    <string name="search_action">🔍 Buscar</string>
+    <string name="login_action">👤 Iniciar Sesión</string>
+    <string name="account_action">👤 Mi Cuenta</string>
+    <string name="cart_icon">🛒</string>
+    <string name="cart_count">0</string>
+    <string name="welcome_message">🎲 ¡Bienvenido a MeepleStore!\nEncuentra tu próximo juego de mesa favorito</string>
+    <string name="start_order">Iniciar pedido</string>
+    <string name="footer_text">Proyecto Venta de Juegos de Mesa Online - 2026</string>
+
+
+    <string name="category_board_games">Juegos de mesa</string>
+    <string name="category_card_games">Juegos de cartas</string>
+    <string name="category_accessories">Accesorios</string>
+    <string name="category_new">Lo nuevo</string>
+    <string name="category_coming_soon">Próximamente</string>
+
+
+    <string name="product_catan_title">Catán Original</string>
+    <string name="product_catan_desc">Juego clásico de estrategia y comercio.</string>
+    <string name="product_catan_price">Precio: $29.990 | Stock: 5</string>
+
+    <string name="product_carcassonne_title">Carcassonne</string>
+    <string name="product_carcassonne_desc">Construye tu territorio medieval.</string>
+    <string name="product_carcassonne_price">Precio: $29.990 | Stock: 6</string>
+
+    <string name="product_forest_title">Forest Shuffle</string>
+    <string name="product_forest_desc">Crea un ecosistema boscoso equilibrado.</string>
+    <string name="product_forest_price">Precio: $32.990 | Stock: 2</string>
+
+    <string name="btn_go_cart">Ir al carrito de compra</string>
+    <string name="quantity_hint">Cantidad</string>
+
+
+    <string name="emoji_dice">🎲</string>
+    <string name="emoji_pawn">♟️</string>
+    <string name="emoji_target">🎯</string>
+    <string name="emoji_trophy">🏆</string>
+
+
+    <string name="step_choose">1. Elige</string>
+    <string name="step_order">2. Pide</string>
+    <string name="step_receive">3. Recibe</string>
+    <string name="step_play">4. ¡Juega!</string>
+
+
+    <string name="cd_logo">Logo de MeepleStore</string>
+    <string name="cd_banner">Banner principal de MeepleStore</string>
+    <string name="cd_catan">Imagen del juego Catan</string>
+    <string name="cd_carcassonne">Imagen del juego Carcassonne</string>
+    <string name="cd_forest">Imagen del juego Forest Shuffle</string>
+</resources>
